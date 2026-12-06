@@ -1,3 +1,6 @@
+#ifndef TIMESERIESGENERATOR_H
+#define TIMESERIESGENERATOR_H
+
 #include <vector>
 #include <iostream>
 
@@ -8,14 +11,11 @@ public:
     TimeSeriesGenerator(int);
     virtual ~TimeSeriesGenerator();
 
-    // Fonction virtuelle pure (= 0) : rend la classe abstraite
     virtual std::vector<double> generateTimeSeries(int) = 0;
-
-    // Fonction statique : utilisable sans créer d'objet
     static void printTimeSeries(const std::vector<double>);
 
 protected:
     int seed;
 };
 
-
+#endif

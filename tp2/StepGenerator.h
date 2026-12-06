@@ -1,3 +1,6 @@
+#ifndef STEPGENERATOR_H
+#define STEPGENERATOR_H
+
 #include "TimeSeriesGenerator.h"
 #include <vector>
 
@@ -14,3 +17,5 @@ public:
     double mean;
     double ecart;
 };
+
+#endif

@@ -1,7 +1,7 @@
 #include "SinWaveGenerator.h"
 #include "StepGenerator.h"
 #include "GaussianGenerator.h"
-#include "TimeSeriesDataset"
+#include "TimeSeriesDataset.h"
 #include "KNN.h"
 
 #include <iostream>

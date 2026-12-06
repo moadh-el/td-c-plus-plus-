@@ -49,10 +49,10 @@ int KNN::predict(const TimeSeriesDataset& trainData, const vector<double>& testS
         distances.push_back(make_pair(dist, trainLabels[i]));
     }
 
-    // Trie du plus proche (plus petite distance) au plus éloigné
+
     sort(distances.begin(), distances.end());
 
-    // Compte les votes des k plus proches voisins
+
     map<int, int> votes;
     int limit = min(k, (int)distances.size());
 
@@ -62,7 +62,7 @@ int KNN::predict(const TimeSeriesDataset& trainData, const vector<double>& testS
         votes[label]++;
     }
 
-    // Recherche la classe la plus fréquente parmi les k voisins
+
     int bestLabel = -1;
     int maxVotes = -1;
 

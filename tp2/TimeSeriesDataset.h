@@ -1,3 +1,6 @@
+#ifndef TIMESERIESDATASET_H
+#define TIMESERIESDATASET_H
+
 #include <vector>
 
 class TimeSeriesDataset
@@ -18,6 +21,7 @@ public:
     const std::vector<int>& getLabels() const;
     int getMaxLength() const;
     int getNumberOfSamples() const;
+    std::vector<double> getTimeSeries(int) const;
 
 private:
 
@@ -31,3 +35,4 @@ private:
     int numberOfSamples;
 };
 
+#endif

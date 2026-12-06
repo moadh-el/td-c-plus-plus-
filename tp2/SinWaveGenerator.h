@@ -1,10 +1,12 @@
-#include "SinWaveGenerator.h"
+#ifndef SINWAVEGENERATOR_H
+#define SINWAVEGENERATOR_H
+
+#include "TimeSeriesGenerator.h"
 #include <vector>
 
 class SinWaveGenerator : public TimeSeriesGenerator
 {
 public:
-
     SinWaveGenerator();
     SinWaveGenerator(double, double, double);
     SinWaveGenerator(double, double, double, int);
@@ -17,3 +19,5 @@ private:
     double frequency;
     double phase;
 };
+
+#endif
